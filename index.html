@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <center>
+            <h1>Random Name Selector</h1>
+            <div class="container">
+                <h4>
+                    To do this, please enter all names getting drawn and kindly press add name to save. press SELECT
+                    RANDOM to randomly draw a name. NOTE that if no names are put it will come up a warning!!! GOOD
+                    LUCK!!!
+                </h4>
+                <input type="text" id="nameInput" placeholder="Enter a name" />
+                <button id="addNameButton" onclick="addName()">Add Name</button>
+                <button id="selectRandomButton" onclick="selectRandomName()">Select Random</button>
+                <div id="selectedName"></div>
+            </div>
+        </center>
+
+        <script src=".//main.js"></script>
+    </body>
+</html>
